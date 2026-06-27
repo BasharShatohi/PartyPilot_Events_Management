@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horizontal Cards</title>
+<style>
+ .container {
+    display: flex;
+    justify-content: space-around; /* Adjusts spacing between cards */
+  }
+  
+ .card {
+    width: 200px; /* Width of each card */
+    border: 1px solid #ccc; /* Optional: adds a border around each card */
+    padding: 100px; /* Adds some padding inside each card */
+    box-sizing: border-box; /* Ensures padding does not increase the total width */
+  }
+  
+ .card img {
+    width: 100%; /* Makes the image take the full width of the card */
+    height: auto; /* Maintains aspect ratio of the image */
+  }
+  
+ .card button {
+    display: block; /* Makes the button take the full width of its container */
+    margin-top: 100px; /* Adds some space above the button */
+
+  
+
+  }
+
+  .dr{
+    position: relative;
+    top: 10px;
+    left: 100px;
+    
+  }
+</style>
+</head>
+<body>
+
+<div class="dr container ">
+  <div class="card">
+    <img src="image1.jpg" alt="Image 1">
+    <button>Button 1</button>
+  </div>
+  <div class="card">
+    <img src="image2.jpg" alt="Image 2">
+    <button>Button 2</button>
+  </div>
+  <div class="card">
+    <img src="image3.jpg" alt="Image 3">
+    <button>Button 3</button>
+  </div>
+  <div class="card">
+    <img src="image4.jpg" alt="Image 4">
+    <button>Button 4</button>
+  </div>
+</div>
+
+</body>
+</html>
